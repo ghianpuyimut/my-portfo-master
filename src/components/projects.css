@@ -1,0 +1,116 @@
+.projects-section {
+  position: relative;
+  padding: 80px 20px;
+  background: linear-gradient(to bottom right, #a2d9ff, #e0faff, #ffffff);
+  overflow: hidden;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.projects-title {
+  font-size: 2.5rem;
+  color: #004d73;
+  margin-bottom: 40px;
+  text-shadow: 0 2px 8px rgba(255, 255, 255, 0.7);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(0, 100, 150, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  backdrop-filter: blur(6px);
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 150, 255, 0.4);
+}
+
+.project-card h3 {
+  color: #0077a3;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  color: #004d73;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.project-link {
+  color: #006a8e;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.project-link:hover {
+  color: #0099cc;
+}
+
+/* 🫧 Gelembung animasi */
+.bubbles div {
+  position: absolute;
+  bottom: -50px;
+  width: 20px;
+  height: 20px;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  animation: bubble 10s infinite ease-in;
+}
+
+.bubbles div:nth-child(1) {
+  left: 10%;
+  width: 25px;
+  height: 25px;
+  animation-delay: 0s;
+}
+.bubbles div:nth-child(2) {
+  left: 30%;
+  width: 15px;
+  height: 15px;
+  animation-delay: 2s;
+}
+.bubbles div:nth-child(3) {
+  left: 50%;
+  width: 20px;
+  height: 20px;
+  animation-delay: 4s;
+}
+.bubbles div:nth-child(4) {
+  left: 70%;
+  width: 25px;
+  height: 25px;
+  animation-delay: 6s;
+}
+.bubbles div:nth-child(5) {
+  left: 90%;
+  width: 18px;
+  height: 18px;
+  animation-delay: 8s;
+}
+
+@keyframes bubble {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 0.7;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100vh) scale(1.2);
+    opacity: 0;
+  }
+}
